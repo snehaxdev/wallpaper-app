@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'dart:convert';
-import 'package:http/http.dart' as http;
-import 'api_key.dart';
+import 'package:http/http.dart' as http; 
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -9,7 +8,7 @@ void main() async {
   final response = await http.get(
     Uri.parse("https://api.pexels.com/v1/curated?per_page=5"),
     headers: {
-      "Authorization": pexelsApiKey,
+      
     },
   );
 
